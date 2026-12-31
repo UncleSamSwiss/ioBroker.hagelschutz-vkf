@@ -45,7 +45,7 @@ Adapter for hagelschutz-einfach-automatisch.ch of the cantonal building insuranc
 
 MIT License
 
-Copyright (c) 2026 UncleSamSwiss <samuel.weibel@gmail.com>
+Copyright (c) 2026-2027 UncleSamSwiss <samuel.weibel@gmail.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
